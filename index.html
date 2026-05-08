@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>The Edgewater Manifesto · Christie's International Real Estate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Noto+Serif+KR:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    /* Christie's Red — primary */
+    --red: #A01617;
+    --red-deep: #6E0E0F;
+    --red-soft: #C84849;
+    --gold: #b08a3e;
+    --gold-soft: #d6b876;
+    --ink: #0c1929;
+    --ink-soft: #2a3a4d;
+    --paper: #fafaf7;
+    --paper-warm: #f3eee5;
+    --paper-cream: #ede4d2;
+    --line: #d8d2c4;
+    --line-red: rgba(160, 22, 23, 0.18);
+    --green: #4a6b3a;
+    --serif: 'Cormorant Garamond', Georgia, serif;
+    --sans: 'Inter', -apple-system, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: var(--sans);
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page { max-width: 920px; margin: 0 auto; padding: 0; }
+  .pad { padding: 0 48px; }
+
+  /* === Top bar — Christie's red bar === */
+  .red-bar {
+    background: var(--red);
+    color: var(--paper);
+    padding: 10px 48px;
+    font-size: 10px;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 500;
+  }
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 48px 20px;
+    border-bottom: 2px solid var(--red);
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .brand {
+    font-family: var(--serif);
+    font-size: 24px;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0.04em;
+    color: var(--red);
+  }
+  .brand em { font-style: italic; color: var(--ink); font-weight: 500; }
+
+  /* === HERO === */
+  .hero {
+    text-align: center;
+    padding: 96px 48px 80px;
+    border-bottom: 1px solid var(--line);
+    position: relative;
+    background:
+      radial-gradient(ellipse at top, rgba(160,22,23,0.04) 0%, transparent 60%),
+      var(--paper);
+  }
+  .hero::before {
+    content: "MMXXVI";
+    position: absolute;
+    top: 32px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 13px;
+    letter-spacing: 0.4em;
+    color: var(--red);
+  }
+  .hero .eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 22px;
+    font-weight: 500;
+  }
+  .hero h1 {
+    font-family: var(--serif);
+    font-size: 84px;
+    font-weight: 500;
+    line-height: 0.95;
+    letter-spacing: -0.015em;
+    margin-bottom: 24px;
+    color: var(--ink);
+  }
+  .hero h1 em { font-style: italic; color: var(--red); }
+  .hero .author {
+    margin: 8px 0 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+  }
+  .hero .author .byline {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 16px;
+    color: var(--ink-soft);
+  }
+  .hero .author .kennyname {
+    font-family: var(--serif);
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--ink);
+    border-bottom: 2px solid var(--red);
+    padding-bottom: 2px;
+    letter-spacing: 0.02em;
+  }
+  .hero .epigraph {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 24px;
+    color: var(--ink);
+    max-width: 620px;
+    margin: 24px auto 32px;
+    line-height: 1.45;
+    padding: 18px 0;
+    border-top: 1px solid var(--line-red);
+    border-bottom: 1px solid var(--line-red);
+    position: relative;
+  }
+  .hero .epigraph em {
+    color: var(--red);
+    font-weight: 500;
+  }
+  .hero .epigraph .quote-mark {
+    color: var(--red);
+    font-size: 32px;
+    font-style: normal;
+    vertical-align: -4px;
+    margin: 0 4px;
+    font-weight: 600;
+  }
+  .hero .sub {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 21px;
+    color: var(--ink-soft);
+    max-width: 660px;
+    margin: 0 auto 8px;
+    line-height: 1.4;
+  }
+  .hero .meta {
+    margin-top: 32px;
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .hero .meta span { color: var(--red); font-weight: 600; }
+
+  /* === Preamble === */
+  .preamble {
+    background: var(--paper-warm);
+    padding: 64px 48px;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    position: relative;
+  }
+  .preamble::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent 0%, var(--red) 30%, var(--red) 70%, transparent 100%);
+  }
+  .preamble-inner { max-width: 720px; margin: 0 auto; }
+  .preamble .label {
+    font-size: 11px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 14px;
+    text-align: center;
+    font-weight: 600;
+  }
+  .preamble h2 {
+    font-family: var(--serif);
+    font-size: 34px;
+    font-weight: 500;
+    margin-bottom: 24px;
+    text-align: center;
+    line-height: 1.15;
+  }
+  .preamble h2 em { font-style: italic; color: var(--red); }
+  .preamble p {
+    font-family: var(--serif);
+    font-size: 18px;
+    color: var(--ink);
+    line-height: 1.7;
+    text-align: center;
+  }
+  .preamble p + p { margin-top: 18px; font-size: 15px; font-family: var(--sans); color: var(--ink-soft); font-style: normal; line-height: 1.8; }
+
+  /* === Patricia spotlight === */
+  .leader {
+    background: var(--ink);
+    color: var(--paper);
+    text-align: center;
+    padding: 80px 48px;
+    position: relative;
+    border-bottom: 4px solid var(--red);
+  }
+  .leader::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: var(--red);
+  }
+  .leader .label {
+    font-size: 11px;
+    letter-spacing: 0.5em;
+    text-transform: uppercase;
+    color: var(--red-soft);
+    margin-bottom: 24px;
+    font-weight: 600;
+  }
+  .leader h2 {
+    font-family: var(--serif);
+    font-size: 26px;
+    font-weight: 400;
+    color: rgba(250,250,247,0.65);
+    margin-bottom: 8px;
+    font-style: italic;
+  }
+  .leader .name {
+    font-family: var(--serif);
+    font-size: 92px;
+    font-weight: 500;
+    line-height: 0.92;
+    margin-bottom: 14px;
+    letter-spacing: -0.015em;
+    color: var(--paper);
+  }
+  .leader .name em { font-style: italic; color: var(--red-soft); }
+  .leader .title {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 19px;
+    color: rgba(250,250,247,0.75);
+    margin-bottom: 32px;
+  }
+  .leader .stars {
+    color: var(--gold-soft);
+    font-size: 24px;
+    letter-spacing: 0.22em;
+    margin-bottom: 8px;
+  }
+  .leader .review-line {
+    font-size: 12px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: rgba(250,250,247,0.65);
+    margin-bottom: 36px;
+  }
+  .leader-metrics {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0;
+    margin: 0 auto;
+    max-width: 760px;
+    border: 1px solid rgba(250,250,247,0.18);
+  }
+  .leader-metrics .m {
+    text-align: center;
+    padding: 24px 8px;
+    border-right: 1px solid rgba(250,250,247,0.14);
+  }
+  .leader-metrics .m:last-child { border-right: none; }
+  .leader-metrics .v {
+    font-family: var(--serif);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1;
+    margin-bottom: 6px;
+    color: var(--paper);
+  }
+  .leader-metrics .v em { font-style: italic; color: var(--red-soft); }
+  .leader-metrics .l {
+    font-size: 9px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: rgba(250,250,247,0.6);
+  }
+  .leader .quote {
+    margin: 40px auto 0;
+    max-width: 700px;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 24px;
+    color: var(--paper);
+    line-height: 1.45;
+  }
+  .leader .quote::before { content: "\201C "; color: var(--red-soft); font-size: 32px; }
+  .leader .quote::after { content: " \201D"; color: var(--red-soft); font-size: 32px; }
+  .leader .attribution {
+    margin-top: 18px;
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: rgba(250,250,247,0.55);
+  }
+  .leader .attribution span { color: var(--red-soft); font-weight: 600; }
+
+  /* === Pull-quote: only with you === */
+  .pull {
+    background: var(--red);
+    color: var(--paper);
+    padding: 64px 48px;
+    text-align: center;
+  }
+  .pull-inner { max-width: 720px; margin: 0 auto; }
+  .pull .label {
+    font-size: 11px;
+    letter-spacing: 0.5em;
+    text-transform: uppercase;
+    color: rgba(250,250,247,0.7);
+    margin-bottom: 20px;
+  }
+  .pull p {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 32px;
+    line-height: 1.35;
+    font-weight: 500;
+  }
+  .pull p em { font-style: normal; font-weight: 600; }
+
+  /* === sections === */
+  section { padding: 64px 48px 0; }
+  .section-title {
+    font-size: 11px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 14px;
+    text-align: center;
+    font-weight: 600;
+  }
+  .section-h {
+    font-family: var(--serif);
+    font-size: 38px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 36px;
+    line-height: 1.15;
+  }
+  .section-h em { font-style: italic; color: var(--red); }
+
+  .stat-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    border: 1px solid var(--line);
+    background: var(--paper);
+  }
+  .stat-cell {
+    text-align: center;
+    padding: 24px 8px;
+    border-right: 1px solid var(--line);
+  }
+  .stat-cell:last-child { border-right: none; }
+  .stat-cell .v {
+    font-family: var(--serif);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .stat-cell .v em { font-style: italic; color: var(--red); }
+  .stat-cell .l {
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+
+  .swot-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .swot-card {
+    border: 1px solid var(--line);
+    padding: 28px 24px;
+    background: var(--paper);
+  }
+  .swot-card.green { border-left: 4px solid var(--green); }
+  .swot-card.red { border-left: 4px solid var(--red); }
+  .swot-card.gold { border-left: 4px solid var(--red); background: var(--paper-warm); }
+  .swot-card .head {
+    font-size: 11px;
+    letter-spacing: 0.26em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-bottom: 16px;
+    font-weight: 600;
+  }
+  .swot-card .head.g { color: var(--green); }
+  .swot-card .head.r { color: var(--red); }
+  .swot-card .head.gd { color: var(--red); }
+  .swot-card ol {
+    list-style: none;
+    counter-reset: swot;
+  }
+  .swot-card li {
+    counter-increment: swot;
+    padding: 12px 0;
+    border-bottom: 1px dotted var(--line);
+    font-size: 14px;
+    color: var(--ink);
+    line-height: 1.55;
+  }
+  .swot-card li:last-child { border-bottom: none; }
+  .swot-card li::before {
+    content: counter(swot, decimal-leading-zero);
+    font-family: var(--serif);
+    font-style: italic;
+    color: var(--red);
+    margin-right: 10px;
+    font-size: 17px;
+    font-weight: 600;
+  }
+  .swot-card li b {
+    font-weight: 500;
+    display: block;
+    margin-bottom: 2px;
+  }
+  .swot-card li span {
+    font-size: 12px;
+    color: var(--ink-soft);
+  }
+
+  /* Roadmap */
+  .roadmap-intro {
+    text-align: center;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 18px;
+    color: var(--ink-soft);
+    max-width: 640px;
+    margin: 0 auto 32px;
+    line-height: 1.5;
+  }
+  .roadmap-intro span { color: var(--red); font-weight: 600; }
+  .roadmap {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+  }
+  .quarter {
+    padding: 28px 18px 32px;
+    border-right: 1px solid var(--line);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    position: relative;
+  }
+  .quarter:first-child { border-left: 1px solid var(--line); }
+  .quarter::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--red);
+    opacity: 0;
+  }
+  .quarter:nth-child(1)::before { opacity: 0.4; }
+  .quarter:nth-child(2)::before { opacity: 0.6; }
+  .quarter:nth-child(3)::before { opacity: 0.8; }
+  .quarter:nth-child(4)::before { opacity: 1; }
+  .quarter .q {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 14px;
+    color: var(--red);
+    margin-bottom: 6px;
+    font-weight: 600;
+  }
+  .quarter .head {
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 14px;
+    line-height: 1.2;
+  }
+  .quarter ul { list-style: none; }
+  .quarter li {
+    font-size: 12px;
+    color: var(--ink-soft);
+    padding: 4px 0;
+    line-height: 1.5;
+  }
+  .quarter li::before {
+    content: "\2014  ";
+    color: var(--red);
+  }
+
+  /* === Why Kenny — strong section === */
+  .why {
+    background: var(--paper-cream);
+    padding: 72px 48px;
+    margin-top: 64px;
+    border-top: 4px solid var(--red);
+    border-bottom: 1px solid var(--line);
+  }
+  .why-inner { max-width: 820px; margin: 0 auto; }
+  .why .label {
+    font-size: 11px;
+    letter-spacing: 0.5em;
+    text-transform: uppercase;
+    color: var(--red);
+    text-align: center;
+    margin-bottom: 16px;
+    font-weight: 600;
+  }
+  .why h2 {
+    font-family: var(--serif);
+    font-size: 48px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 14px;
+    line-height: 1.05;
+  }
+  .why h2 em { font-style: italic; color: var(--red); }
+  .why .lede {
+    text-align: center;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 19px;
+    color: var(--ink-soft);
+    max-width: 640px;
+    margin: 0 auto 48px;
+    line-height: 1.5;
+  }
+  .why-rows {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .why-row {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: 24px;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--line-red);
+    align-items: start;
+  }
+  .why-row:last-child { border-bottom: none; }
+  .why-row .num {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 56px;
+    color: var(--red);
+    font-weight: 500;
+    line-height: 0.9;
+  }
+  .why-row .body { padding-top: 4px; }
+  .why-row .h {
+    font-family: var(--serif);
+    font-size: 26px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    line-height: 1.2;
+  }
+  .why-row .h em { font-style: italic; color: var(--red); }
+  .why-row .desc {
+    font-size: 14px;
+    color: var(--ink);
+    line-height: 1.7;
+  }
+  .why-row .desc b { color: var(--red); font-weight: 600; }
+
+  /* Closing */
+  .closing {
+    text-align: center;
+    padding: 72px 48px 40px;
+    background: var(--paper);
+  }
+  .closing p {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 22px;
+    color: var(--ink);
+    line-height: 1.5;
+    max-width: 640px;
+    margin: 0 auto;
+  }
+  .closing p em { color: var(--red); font-weight: 500; }
+  .closing .signature {
+    margin-top: 36px;
+    font-size: 11px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .closing .signature span { color: var(--red); font-weight: 600; }
+
+  footer {
+    padding: 32px 48px;
+    border-top: 4px solid var(--red);
+    text-align: center;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    background: var(--ink);
+    color: var(--paper);
+  }
+  footer .top {
+    color: var(--red-soft);
+    font-weight: 600;
+  }
+  footer .kenny {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 14px;
+    text-transform: none;
+    letter-spacing: 0.02em;
+    color: var(--gold-soft);
+    margin-top: 10px;
+  }
+  footer .kenny span { color: var(--red-soft); font-weight: 600; }
+
+  @media (max-width: 720px) {
+    .pad, .topbar, .red-bar { padding-left: 24px; padding-right: 24px; }
+    .hero { padding: 64px 24px 48px; }
+    .hero h1 { font-size: 50px; }
+    .hero .author .kennyname { font-size: 20px; }
+    .hero .epigraph { font-size: 19px; padding: 14px 0; margin: 18px auto 24px; }
+    .hero .sub { font-size: 17px; }
+    .preamble { padding: 44px 24px; }
+    .preamble h2 { font-size: 26px; }
+    .leader { padding: 56px 24px; }
+    .leader .name { font-size: 56px; }
+    .leader-metrics { grid-template-columns: repeat(2, 1fr); }
+    .leader-metrics .m:nth-child(odd) { border-right: 1px solid rgba(250,250,247,0.14); }
+    .leader-metrics .m:nth-child(even) { border-right: none; }
+    .leader-metrics .m:not(:nth-last-child(-n+2)) { border-bottom: 1px solid rgba(250,250,247,0.14); }
+    .leader .quote { font-size: 19px; }
+    .pull { padding: 44px 24px; }
+    .pull p { font-size: 22px; }
+    section { padding: 48px 24px 0; }
+    .stat-row { grid-template-columns: repeat(2, 1fr); }
+    .stat-cell:nth-child(2) { border-right: none; }
+    .stat-cell:nth-child(1), .stat-cell:nth-child(2) { border-bottom: 1px solid var(--line); }
+    .swot-grid { grid-template-columns: 1fr; }
+    .roadmap { grid-template-columns: 1fr; }
+    .quarter { border-left: 1px solid var(--line); border-bottom: none; }
+    .quarter:last-child { border-bottom: 1px solid var(--line); }
+    .why { padding: 48px 24px; }
+    .why h2 { font-size: 32px; }
+    .why-row { grid-template-columns: 60px 1fr; gap: 16px; }
+    .why-row .num { font-size: 40px; }
+    .why-row .h { font-size: 20px; }
+    .closing { padding: 48px 24px 32px; }
+    .closing p { font-size: 18px; }
+    footer { padding: 24px; }
+    .section-h { font-size: 28px; }
+    .topbar { flex-direction: column; gap: 10px; align-items: flex-start; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Christie's red bar -->
+<div class="red-bar">An Affiliate of Christie's International Real Estate &middot; Edgewater Office</div>
+
+<div class="page">
+
+  <div class="topbar">
+    <div class="brand">CHRISTIE'S <em>International Real Estate</em></div>
+    <div>Internal Manifesto &middot; Spring MMXXVI</div>
+  </div>
+
+  <!-- HERO === -->
+  <div class="hero">
+    <div class="eyebrow" style="margin-top:18px;">A Manifesto for the Edgewater Office</div>
+    <h1>The <em>Edgewater</em><br>Manifesto</h1>
+    <div class="author">
+      <span class="byline">By</span>
+      <span class="kennyname">Kenny Baek</span>
+    </div>
+    <div class="epigraph">
+      <span class="quote-mark">&#8220;</span>What I trust most is her <em>character</em>.<span class="quote-mark">&#8221;</span>
+    </div>
+    <div class="sub">A field report on the office's next decade &mdash; and the leader who will guide it.</div>
+    <div class="meta">For <span>Patricia Lleras</span> &middot; Office Manager</div>
+  </div>
+
+  <!-- PREAMBLE -->
+  <div class="preamble">
+    <div class="preamble-inner">
+      <div class="label">Preamble</div>
+      <h2>An office is not a roster. It is a <em>doctrine</em>, a market, and the <em>leader</em> who holds them together.</h2>
+      <p style="font-style:italic;">For Patricia &mdash; the leader I came to Christie's for.</p>
+      <p>Edgewater enters 2026 with thirty-three licensed agents, two specialty teams, a Hudson Riverfront address, and a price spectrum from $300K starter condominiums to $1.4M+ luxury homes. Beneath those numbers sits a quieter advantage &mdash; the office is led by one of the most decorated brokers in Bergen County. The lanes ahead of us are still wide open. This manifesto names them &mdash; and names the role I'd like to play, beside her.</p>
+    </div>
+  </div>
+
+  <!-- THE LEADER === Patricia Spotlight === -->
+  <div class="leader">
+    <div class="label">The Leader</div>
+    <h2>Behind every great office</h2>
+    <div class="name">Patricia <em>Lleras</em></div>
+    <div class="title">Office Manager &middot; Broker Manager &middot; Mentor</div>
+    <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+    <div class="review-line">5.0 / 5 &middot; 38 verified client reviews</div>
+    <div class="leader-metrics">
+      <div class="m"><div class="v"><em>87</em></div><div class="l">Properties Sold</div></div>
+      <div class="m"><div class="v">11</div><div class="l">Sales / Last 12mo</div></div>
+      <div class="m"><div class="v"><em>11</em></div><div class="l">Years &middot; Christie's</div></div>
+      <div class="m"><div class="v">$1.4M</div><div class="l">Top Closing</div></div>
+      <div class="m"><div class="v"><em>2</em></div><div class="l">Languages</div></div>
+    </div>
+    <div class="quote">A bilingual broker bridging Bergen, Hudson, and the city beyond &mdash; teaching the next generation while still leading from the front.</div>
+    <div class="attribution">A track record built over <span>a decade</span> at Christie's</div>
+  </div>
+
+  <!-- PULL — only with you -->
+  <div class="pull">
+    <div class="pull-inner">
+      <div class="label">A Personal Note</div>
+      <p>I came to Christie's <em>for one reason</em> &mdash; and her name is on the door of this manifesto.</p>
+    </div>
+  </div>
+
+  <!-- CURRENT STATE -->
+  <section>
+    <div class="section-title">Current State</div>
+    <h2 class="section-h">The office, by the <em>numbers</em></h2>
+    <div class="stat-row">
+      <div class="stat-cell">
+        <div class="v"><em>33</em></div>
+        <div class="l">Licensed Agents</div>
+      </div>
+      <div class="stat-cell">
+        <div class="v">2</div>
+        <div class="l">Specialty Teams</div>
+      </div>
+      <div class="stat-cell">
+        <div class="v"><em>4,000</em></div>
+        <div class="l">Sq Ft &middot; Hudson Riverfront</div>
+      </div>
+      <div class="stat-cell">
+        <div class="v">$300K&ndash;$1.4M+</div>
+        <div class="l">Active Price Spectrum</div>
+      </div>
+    </div>
+    <p style="text-align:center; font-size:13px; color:var(--ink-soft); margin-top:16px; font-style:italic; font-family:var(--serif);">
+      Top brokers averaging eleven sales per twelve months &middot; Bergen + Hudson + NYC dual-representation
+    </p>
+  </section>
+
+  <!-- STRENGTHS / GAPS -->
+  <section>
+    <div class="section-title">Strengths &amp; Gaps</div>
+    <h2 class="section-h">What Patricia's office leads with &mdash; and what's still <em>quiet</em></h2>
+    <div class="swot-grid">
+
+      <div class="swot-card green">
+        <div class="head g">Strengths</div>
+        <ol>
+          <li><b>Patricia's leadership at the helm</b><span>Eleven-year, 5-star track record at Christie's. The office grows around her cadence &mdash; bilingual, luxury, mentor-driven.</span></li>
+          <li><b>Christie's heritage</b><span>Global luxury brand with 250+ years of trust &mdash; instant credibility on every listing presentation.</span></li>
+          <li><b>Spanish bilingual layer</b><span>Patricia, Debra, the Morales Group &mdash; an unmatched Latin-client capacity in Bergen and Hudson.</span></li>
+          <li><b>Hudson Riverfront location</b><span>Proximity to Manhattan + skyline backdrop &mdash; a daily marketing asset most NJ offices cannot claim.</span></li>
+          <li><b>$1M+ luxury entry</b><span>Recent $1.4M Jersey City and $1.27M Glen Ridge dual-representation closings prove the office plays at the higher tier.</span></li>
+        </ol>
+      </div>
+
+      <div class="swot-card red">
+        <div class="head r">Gaps</div>
+        <ol>
+          <li><b>Korean client layer untapped</b><span>Tenafly, Closter, Englewood, Fort Lee carry one of the densest Korean-American buyer pools in NJ &mdash; yet the office has no dedicated bilingual coverage.</span></li>
+          <li><b>Digital data pipeline thin</b><span>Listings, market intel, CRM lean manual. Zillow, IDX, NJMLS automation is unbuilt &mdash; the agents who win the next cycle will be the data-fluent ones.</span></li>
+          <li><b>Cross-team referral system informal</b><span>Morales Group + MP Home Collection + 27 individual agents &mdash; deal-share happens on goodwill, not infrastructure.</span></li>
+          <li><b>Junior onboarding ad-hoc</b><span>No documented playbook for new-license agents. Mentor capacity exists; the curriculum doesn't.</span></li>
+          <li><b>Roster visibility uneven</b><span>Recent transfer-ins (e.g. Debra Morin from Schmitt) aren't yet on the public roster &mdash; clients can't find them, referrals leak.</span></li>
+        </ol>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- OPPORTUNITIES -->
+  <section>
+    <div class="section-title">Opportunities</div>
+    <h2 class="section-h">Five lanes Patricia's office can <em>own</em></h2>
+    <div class="swot-grid" style="grid-template-columns: 1fr;">
+      <div class="swot-card gold">
+        <div class="head gd">Wide open</div>
+        <ol>
+          <li><b>Korean buyer pipeline</b><span>Pair her existing Spanish bilingual layer with Korean bilingual outreach &mdash; a double-bilingual brokerage is rare in Bergen. Tenafly &middot; Closter &middot; Fort Lee = the $1.5M&ndash;$3M sweet spot.</span></li>
+          <li><b>Data-driven listing presentations</b><span>Automated Zillow / NJMLS pulls + neighborhood comps + interactive walk-throughs. Christie's brand at modern UX speed &mdash; a compounding edge.</span></li>
+          <li><b>Cross-team referral platform</b><span>A lightweight internal board: who specializes where, who has hot buyers. Friction-free deal share + commission protection.</span></li>
+          <li><b>Mentor program formalization</b><span>Patricia's playbook, codified into a 12-week onboarding curriculum &mdash; a recruiting advantage when other brokerages just hand a license-holder a desk.</span></li>
+          <li><b>$1.5M+ luxury bracket</b><span>Mid-stride into $1M+. With Hudson view inventory and Christie's brand, the $1.5M&ndash;$3M tier is the natural next step.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROADMAP -->
+  <section>
+    <div class="section-title">12-Month Horizon</div>
+    <h2 class="section-h">A staged path forward, under <em>her</em> stewardship</h2>
+    <div class="roadmap-intro">
+      Each quarter compounds the last. The office moves on <span>Patricia's cadence</span> &mdash; deliberate, bilingual, luxury-leaning.
+    </div>
+    <div class="roadmap">
+      <div class="quarter">
+        <div class="q">Q2 &middot; 2026</div>
+        <div class="head">Foundations</div>
+        <ul>
+          <li>Korean outreach launch (Tenafly + Closter)</li>
+          <li>Data pipeline v1 (Zillow + NJMLS)</li>
+          <li>Roster gap fix (transfer-ins on public site)</li>
+        </ul>
+      </div>
+      <div class="quarter">
+        <div class="q">Q3 &middot; 2026</div>
+        <div class="head">Systems</div>
+        <ul>
+          <li>Cross-team referral board live</li>
+          <li>Listing presentation digital v1</li>
+          <li>Mentor curriculum drafted</li>
+        </ul>
+      </div>
+      <div class="quarter">
+        <div class="q">Q4 &middot; 2026</div>
+        <div class="head">Scale</div>
+        <ul>
+          <li>$1.5M+ tier campaign (3 hero listings)</li>
+          <li>Mentor program cohort 1</li>
+          <li>Korean closings target: 3&ndash;5</li>
+        </ul>
+      </div>
+      <div class="quarter">
+        <div class="q">Q1 &middot; 2027</div>
+        <div class="head">Compound</div>
+        <ul>
+          <li>Office YoY GCI growth review</li>
+          <li>Junior intake from mentor program</li>
+          <li>NYC dual-rep volume doubling</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY KENNY === Strong section === -->
+  <div class="why">
+    <div class="why-inner">
+      <div class="label">Why I'm Needed Here</div>
+      <h2>Why <em>this</em> office, why <em>now</em>, why <em>me</em>.</h2>
+      <p class="lede">The lanes above don't open by themselves. Each one needs a person willing to build it &mdash; and the gaps map cleanly onto what I bring.</p>
+
+      <div class="why-rows">
+
+        <div class="why-row">
+          <div class="num">01</div>
+          <div class="body">
+            <div class="h">The <em>Korean</em> layer the office doesn't have yet</div>
+            <div class="desc">Patricia's Spanish layer is a moat &mdash; but Bergen's other half is Korean. Tenafly, Closter, Fort Lee, Englewood: <b>some of the densest Korean-American buyer pools in NJ</b>. I'm a native Korean speaker who has spent the last decade running Newton School, where the parents are exactly that demographic. <b>That is a warm pipeline that no other agent in the office can deliver.</b></div>
+          </div>
+        </div>
+
+        <div class="why-row">
+          <div class="num">02</div>
+          <div class="body">
+            <div class="h">The <em>data &amp; tech</em> backbone the office needs</div>
+            <div class="desc">Zillow / NJMLS / IDX automation, market dashboards, listing pipelines &mdash; <b>I build them.</b> What takes the office a week of manual pulling, I can render in a dashboard. Patricia's intuition + a data pipeline = closings the manual office misses.</div>
+          </div>
+        </div>
+
+        <div class="why-row">
+          <div class="num">03</div>
+          <div class="body">
+            <div class="h">A <em>parent network</em> already inside the buyer pool</div>
+            <div class="desc">Newton School families = Bergen's high-income parents already invested in the area. <b>They trust me before I'm an agent.</b> The transition from tutor to broker is short and warm &mdash; not a cold-outreach cycle.</div>
+          </div>
+        </div>
+
+        <div class="why-row">
+          <div class="num">04</div>
+          <div class="body">
+            <div class="h">A <em>digital-first</em> presentation that matches Christie's brand</div>
+            <div class="desc">Interactive walk-throughs, drone-augmented tours, modern client-facing brochures, multilingual narration. Christie's brand at the speed today's buyers expect &mdash; not last decade's PDFs.</div>
+          </div>
+        </div>
+
+        <div class="why-row">
+          <div class="num">05</div>
+          <div class="body">
+            <div class="h">A <em>student</em> who came to Christie's for one teacher</div>
+            <div class="desc">I am here for Patricia's mentorship. I'd like to spend the next decade learning from the broker the rest of Bergen learns from. <b>The decision to come to Christie's was the decision to learn from her, specifically.</b></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- CLOSING -->
+  <div class="closing">
+    <p>An office grows in the shape of its leader. <em>Patricia's</em> shape is bilingual, luxury, mentor-driven, and quietly ambitious. The next decade of Edgewater grows into that shape &mdash; and I'd like to help build it, beside her.</p>
+    <div class="signature">Kenny Baek &middot; <span>Spring MMXXVI</span></div>
+  </div>
+
+  <footer>
+    <div class="top">Christie's International Real Estate Group &middot; NNJ &middot; Edgewater</div>
+    <div class="kenny">
+      An internal manifesto, prepared in admiration of <span>Patricia Lleras'</span> leadership
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>

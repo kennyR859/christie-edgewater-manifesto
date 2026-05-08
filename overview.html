@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>Christie's International Real Estate · Edgewater Office</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Noto+Serif+KR:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0c1929;
+    --ink-soft: #2a3a4d;
+    --paper: #fafaf7;
+    --paper-warm: #f3eee5;
+    --gold: #b08a3e;
+    --gold-soft: #d6b876;
+    --line: #d8d2c4;
+    --serif: 'Cormorant Garamond', Georgia, serif;
+    --serif-kr: 'Noto Serif KR', 'Cormorant Garamond', serif;
+    --sans: 'Inter', -apple-system, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: var(--sans);
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  body[data-lang="kr"] { font-family: var(--sans); }
+  body[data-lang="kr"] .serif { font-family: var(--serif-kr); }
+
+  .page {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 56px 48px 72px;
+  }
+
+  /* === Top bar === */
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--line);
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .brand {
+    font-family: var(--serif);
+    font-size: 22px;
+    letter-spacing: 0.04em;
+    color: var(--ink);
+    text-transform: none;
+    font-weight: 500;
+  }
+  .brand em { font-style: italic; color: var(--gold); }
+
+  /* === Language tabs === */
+  .lang-tabs {
+    display: flex;
+    gap: 4px;
+    background: var(--paper-warm);
+    padding: 4px;
+    border-radius: 999px;
+  }
+  .lang-tab {
+    padding: 6px 14px;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    background: transparent;
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    font-family: var(--sans);
+    font-weight: 500;
+    transition: all 0.2s;
+  }
+  .lang-tab.active {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .lang-tab:hover:not(.active) { color: var(--ink); }
+
+  /* === Audio player === */
+  .audio-bar {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 20px;
+    margin-top: 24px;
+    background: var(--ink);
+    color: var(--paper);
+    border-radius: 4px;
+  }
+  .audio-bar .play-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--gold);
+    color: var(--ink);
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: transform 0.15s;
+  }
+  .audio-bar .play-btn:hover { transform: scale(1.06); }
+  .audio-bar .label {
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold-soft);
+  }
+  .audio-bar .narration-title {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 15px;
+    color: var(--paper);
+    margin-top: 2px;
+  }
+  .audio-bar .info {
+    flex: 1;
+  }
+  .audio-bar .bgm-toggle {
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold-soft);
+    cursor: pointer;
+    padding: 6px 10px;
+    border: 1px solid var(--gold);
+    border-radius: 999px;
+    background: transparent;
+    transition: all 0.2s;
+  }
+  .audio-bar .bgm-toggle.on {
+    background: var(--gold);
+    color: var(--ink);
+  }
+
+  /* === Hero === */
+  .hero {
+    text-align: center;
+    padding: 56px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .hero .eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-family: var(--serif);
+    font-size: 54px;
+    font-weight: 500;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    margin-bottom: 14px;
+  }
+  body[data-lang="kr"] .hero h1 {
+    font-family: var(--serif-kr);
+    letter-spacing: 0;
+  }
+  .hero h1 em { font-style: italic; color: var(--gold); }
+  .hero .sub {
+    font-size: 14px;
+    color: var(--ink-soft);
+    letter-spacing: 0.04em;
+  }
+  .hero .addr {
+    margin-top: 28px;
+    font-family: var(--serif);
+    font-size: 18px;
+    color: var(--ink);
+  }
+
+  /* === Stats grid === */
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .stat {
+    text-align: center;
+    padding: 36px 16px;
+    border-right: 1px solid var(--line);
+  }
+  .stat:last-child { border-right: none; }
+  .stat .num {
+    font-family: var(--serif);
+    font-size: 48px;
+    font-weight: 500;
+    color: var(--ink);
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .stat .num em { font-style: italic; color: var(--gold); }
+  .stat .label {
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+
+  section { padding: 56px 0 0; }
+  .section-title {
+    font-size: 11px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 18px;
+    text-align: center;
+  }
+  .section-h {
+    font-family: var(--serif);
+    font-size: 32px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 36px;
+    line-height: 1.15;
+  }
+  body[data-lang="kr"] .section-h { font-family: var(--serif-kr); }
+
+  /* === Spotlight === */
+  .spotlight {
+    background: var(--paper-warm);
+    margin: 56px -48px 0;
+    padding: 56px 48px;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .spotlight-inner {
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .spotlight .role {
+    font-size: 11px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 14px;
+  }
+  .spotlight .name {
+    font-family: var(--serif);
+    font-size: 44px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    line-height: 1.05;
+  }
+  .spotlight .title {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 17px;
+    color: var(--ink-soft);
+    margin-bottom: 28px;
+  }
+  body[data-lang="kr"] .spotlight .name { font-family: var(--serif-kr); }
+  body[data-lang="kr"] .spotlight .title { font-family: var(--serif-kr); font-style: normal; }
+  .stars {
+    color: var(--gold);
+    font-size: 18px;
+    letter-spacing: 0.18em;
+    margin-bottom: 6px;
+  }
+  .review-line {
+    font-size: 13px;
+    color: var(--ink-soft);
+    letter-spacing: 0.04em;
+    margin-bottom: 28px;
+  }
+  .metrics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    border: 1px solid var(--line);
+    background: var(--paper);
+  }
+  .metric {
+    text-align: center;
+    padding: 22px 8px;
+    border-right: 1px solid var(--line);
+  }
+  .metric:last-child { border-right: none; }
+  .metric .v {
+    font-family: var(--serif);
+    font-size: 26px;
+    font-weight: 500;
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+  .metric .v em { font-style: italic; color: var(--gold); }
+  .metric .l {
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .quote {
+    margin-top: 28px;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 17px;
+    color: var(--ink-soft);
+    line-height: 1.5;
+  }
+  body[data-lang="kr"] .quote { font-family: var(--serif-kr); font-style: normal; }
+  .quote::before { content: "\201C "; color: var(--gold); }
+  .quote::after { content: " \201D"; color: var(--gold); }
+
+  /* === Leadership === */
+  .leadership {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+  .lead-card {
+    text-align: center;
+    padding: 24px 12px;
+  }
+  .lead-card .ttl {
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 10px;
+  }
+  .lead-card .nm {
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 6px;
+  }
+  body[data-lang="kr"] .lead-card .nm { font-family: var(--serif-kr); }
+  .lead-card .meta {
+    font-size: 12px;
+    color: var(--ink-soft);
+    letter-spacing: 0.04em;
+  }
+
+  /* === Coverage === */
+  .coverage {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 36px;
+  }
+  .cov-block h3 {
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 12px;
+    color: var(--ink);
+  }
+  body[data-lang="kr"] .cov-block h3 { font-family: var(--serif-kr); }
+  .cov-block p {
+    font-size: 14px;
+    color: var(--ink-soft);
+    line-height: 1.7;
+  }
+  .cov-list {
+    list-style: none;
+    margin-top: 12px;
+  }
+  .cov-list li {
+    font-size: 13px;
+    color: var(--ink-soft);
+    padding: 4px 0;
+    border-bottom: 1px dotted var(--line);
+  }
+  .cov-list li::before {
+    content: "\2014  ";
+    color: var(--gold);
+  }
+
+  /* === Heritage === */
+  .heritage {
+    text-align: center;
+    margin-top: 56px;
+    padding: 36px 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .heritage .yr {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 64px;
+    color: var(--gold);
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .heritage p {
+    font-family: var(--serif);
+    font-size: 18px;
+    color: var(--ink);
+    line-height: 1.45;
+  }
+  body[data-lang="kr"] .heritage p { font-family: var(--serif-kr); font-style: normal; }
+  .heritage p em { font-style: italic; color: var(--gold); }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 28px;
+    border-top: 1px solid var(--line);
+    text-align: center;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  footer .kenny {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 13px;
+    text-transform: none;
+    letter-spacing: 0.02em;
+    color: var(--gold);
+    margin-top: 8px;
+  }
+
+  /* === Lang content visibility === */
+  [data-lang-content] { display: none; }
+  body[data-lang="en"] [data-lang-content="en"],
+  body[data-lang="es"] [data-lang-content="es"],
+  body[data-lang="kr"] [data-lang-content="kr"] { display: inline; }
+  body[data-lang="en"] [data-lang-block="en"],
+  body[data-lang="es"] [data-lang-block="es"],
+  body[data-lang="kr"] [data-lang-block="kr"] { display: block; }
+  [data-lang-block] { display: none; }
+
+  @media (max-width: 720px) {
+    .page { padding: 32px 24px 48px; }
+    .hero h1 { font-size: 38px; }
+    .hero { padding: 40px 0 32px; }
+    .grid-3 { grid-template-columns: 1fr; }
+    .stat { border-right: none; border-bottom: 1px solid var(--line); }
+    .stat:last-child { border-bottom: none; }
+    .spotlight { margin: 36px -24px 0; padding: 36px 24px; }
+    .spotlight .name { font-size: 32px; }
+    .metrics { grid-template-columns: repeat(2, 1fr); }
+    .metric:nth-child(2) { border-right: none; }
+    .metric:nth-child(1), .metric:nth-child(2) { border-bottom: 1px solid var(--line); }
+    .leadership, .coverage { grid-template-columns: 1fr; }
+    .section-h { font-size: 26px; }
+    .topbar { flex-direction: column; gap: 12px; align-items: flex-start; }
+  }
+</style>
+</head>
+<body data-lang="en">
+<div class="page">
+
+  <div class="topbar">
+    <div class="brand">CHRISTIE'S <em>International Real Estate</em></div>
+    <div class="lang-tabs">
+      <button class="lang-tab active" data-lang-btn="en">English</button>
+      <button class="lang-tab" data-lang-btn="es">Espa&ntilde;ol</button>
+      <button class="lang-tab" data-lang-btn="kr">&#54620;&#44397;&#50612;</button>
+    </div>
+  </div>
+
+  <!-- Audio bar -->
+  <div class="audio-bar">
+    <button class="play-btn" id="playBtn" aria-label="Play narration">&#9654;</button>
+    <div class="info">
+      <div class="label">Narration</div>
+      <div class="narration-title">
+        <span data-lang-content="en">A guided tour of the Edgewater office</span>
+        <span data-lang-content="es">Recorrido por la oficina de Edgewater</span>
+        <span data-lang-content="kr">엣지워터 오피스 가이드 투어</span>
+      </div>
+    </div>
+    <button class="bgm-toggle" id="bgmToggle">
+      <span data-lang-content="en">BGM</span>
+      <span data-lang-content="es">M&uacute;sica</span>
+      <span data-lang-content="kr">BGM</span>
+    </button>
+  </div>
+  <audio id="narrationAudio" preload="none"></audio>
+  <audio id="bgmAudio" preload="none" loop></audio>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="eyebrow">
+      <span data-lang-content="en">An Affiliate of Christie's International Real Estate</span>
+      <span data-lang-content="es">Afiliada de Christie's International Real Estate</span>
+      <span data-lang-content="kr">크리스티 인터내셔널 리얼 에스테이트 어필리에이트</span>
+    </div>
+    <h1>
+      <span data-lang-content="en">The <em>Edgewater</em> Office</span>
+      <span data-lang-content="es">La Oficina de <em>Edgewater</em></span>
+      <span data-lang-content="kr"><em>엣지워터</em> 오피스</span>
+    </h1>
+    <div class="sub">
+      <span data-lang-content="en">Bergen &amp; Hudson &middot; Luxury Specialists on the Hudson Riverfront</span>
+      <span data-lang-content="es">Bergen y Hudson &middot; Especialistas de lujo en el frente del r&iacute;o Hudson</span>
+      <span data-lang-content="kr">버겐 &amp; 허드슨 &middot; 허드슨 리버프론트 럭셔리 전문가</span>
+    </div>
+    <div class="addr">4 Pembroke Place, 2<sup>nd</sup> Floor &middot; Edgewater, NJ 07020</div>
+  </div>
+
+  <!-- STATS -->
+  <div class="grid-3">
+    <div class="stat">
+      <div class="num"><em>33</em></div>
+      <div class="label">
+        <span data-lang-content="en">Licensed Agents</span>
+        <span data-lang-content="es">Agentes Licenciados</span>
+        <span data-lang-content="kr">라이선스 에이전트</span>
+      </div>
+    </div>
+    <div class="stat">
+      <div class="num">4,000<span style="font-size:24px"> sqft</span></div>
+      <div class="label">
+        <span data-lang-content="en">Hudson Riverfront</span>
+        <span data-lang-content="es">Frente del Hudson</span>
+        <span data-lang-content="kr">허드슨 리버프론트</span>
+      </div>
+    </div>
+    <div class="stat">
+      <div class="num"><em>2</em></div>
+      <div class="label">
+        <span data-lang-content="en">Specialty Teams</span>
+        <span data-lang-content="es">Equipos Especializados</span>
+        <span data-lang-content="kr">전문 팀</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SPOTLIGHT -->
+  <div class="spotlight">
+    <div class="spotlight-inner">
+      <div class="role">
+        <span data-lang-content="en">Office Manager &middot; Mentor Broker</span>
+        <span data-lang-content="es">Gerente de Oficina &middot; Broker Mentora</span>
+        <span data-lang-content="kr">오피스 매니저 &middot; 멘토 브로커</span>
+      </div>
+      <div class="name">Patricia Lleras</div>
+      <div class="title">
+        <span data-lang-content="en">Broker Manager &middot; Christie's International Real Estate</span>
+        <span data-lang-content="es">Broker Manager &middot; Christie's International Real Estate</span>
+        <span data-lang-content="kr">브로커 매니저 &middot; 크리스티 인터내셔널 리얼 에스테이트</span>
+      </div>
+      <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <div class="review-line">
+        <span data-lang-content="en">5.0 / 5 &middot; 38 verified client reviews</span>
+        <span data-lang-content="es">5.0 / 5 &middot; 38 rese&ntilde;as verificadas</span>
+        <span data-lang-content="kr">5.0 / 5 &middot; 38건의 검증된 고객 후기</span>
+      </div>
+      <div class="metrics">
+        <div class="metric">
+          <div class="v"><em>87</em></div>
+          <div class="l">
+            <span data-lang-content="en">Properties Sold</span>
+            <span data-lang-content="es">Propiedades Vendidas</span>
+            <span data-lang-content="kr">총 거래</span>
+          </div>
+        </div>
+        <div class="metric">
+          <div class="v">11</div>
+          <div class="l">
+            <span data-lang-content="en">Sales &middot; Last 12mo</span>
+            <span data-lang-content="es">Ventas &middot; &Uacute;ltimos 12m</span>
+            <span data-lang-content="kr">최근 12개월</span>
+          </div>
+        </div>
+        <div class="metric">
+          <div class="v"><em>11</em></div>
+          <div class="l">
+            <span data-lang-content="en">Years Experience</span>
+            <span data-lang-content="es">A&ntilde;os de Experiencia</span>
+            <span data-lang-content="kr">11년 경력</span>
+          </div>
+        </div>
+        <div class="metric">
+          <div class="v">$1M+</div>
+          <div class="l">
+            <span data-lang-content="en">Luxury Specialist</span>
+            <span data-lang-content="es">Especialista en Lujo</span>
+            <span data-lang-content="kr">럭셔리 전문</span>
+          </div>
+        </div>
+      </div>
+      <div class="quote">
+        <span data-lang-content="en">A bilingual broker bridging Bergen, Hudson and beyond &mdash; from $300K starter condos to $1.4M+ luxury homes &amp; dual-representation closings.</span>
+        <span data-lang-content="es">Una broker biling&uuml;e que conecta Bergen, Hudson y m&aacute;s all&aacute; &mdash; desde condominios de $300K hasta residencias de lujo de $1.4M+ y cierres de doble representaci&oacute;n.</span>
+        <span data-lang-content="kr">버겐과 허드슨, 그 너머를 잇는 이중언어 브로커 &mdash; 30만 달러대 콘도부터 140만 달러 럭셔리, 듀얼 리프리젠테이션 클로징까지.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- LEADERSHIP -->
+  <section>
+    <div class="section-title">
+      <span data-lang-content="en">Leadership</span>
+      <span data-lang-content="es">Liderazgo</span>
+      <span data-lang-content="kr">리더십</span>
+    </div>
+    <h2 class="section-h">
+      <span data-lang-content="en">Three roles, one team</span>
+      <span data-lang-content="es">Tres roles, un equipo</span>
+      <span data-lang-content="kr">세 가지 역할, 하나의 팀</span>
+    </h2>
+    <div class="leadership">
+      <div class="lead-card">
+        <div class="ttl">
+          <span data-lang-content="en">Regional Vice President</span>
+          <span data-lang-content="es">Vicepresidente Regional</span>
+          <span data-lang-content="kr">리저널 부사장</span>
+        </div>
+        <div class="nm">Joseph Cubias</div>
+        <div class="meta">
+          <span data-lang-content="en">Tri-state regional oversight</span>
+          <span data-lang-content="es">Supervisi&oacute;n regional tri-estatal</span>
+          <span data-lang-content="kr">3주 지역 총괄</span>
+        </div>
+      </div>
+      <div class="lead-card" style="background:var(--paper-warm); border-radius: 4px;">
+        <div class="ttl">
+          <span data-lang-content="en">Office Manager</span>
+          <span data-lang-content="es">Gerente de Oficina</span>
+          <span data-lang-content="kr">오피스 매니저</span>
+        </div>
+        <div class="nm">Patricia Lleras</div>
+        <div class="meta">
+          <span data-lang-content="en">Broker Manager &middot; Mentor</span>
+          <span data-lang-content="es">Broker Manager &middot; Mentora</span>
+          <span data-lang-content="kr">브로커 매니저 &middot; 멘토</span>
+        </div>
+      </div>
+      <div class="lead-card">
+        <div class="ttl">
+          <span data-lang-content="en">Branch Office Manager</span>
+          <span data-lang-content="es">Gerente de Sucursal</span>
+          <span data-lang-content="kr">지점 운영 매니저</span>
+        </div>
+        <div class="nm">Jeannette Seijas Gisonna</div>
+        <div class="meta">
+          <span data-lang-content="en">Operations &amp; agent support</span>
+          <span data-lang-content="es">Operaciones y soporte</span>
+          <span data-lang-content="kr">운영 &amp; 에이전트 지원</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COVERAGE -->
+  <section>
+    <div class="section-title">
+      <span data-lang-content="en">Market Coverage</span>
+      <span data-lang-content="es">Cobertura de Mercado</span>
+      <span data-lang-content="kr">시장 커버리지</span>
+    </div>
+    <h2 class="section-h">
+      <span data-lang-content="en">From the Palisades to the Hudson</span>
+      <span data-lang-content="es">Desde los Palisades al Hudson</span>
+      <span data-lang-content="kr">팰리세이즈에서 허드슨까지</span>
+    </h2>
+    <div class="coverage">
+      <div class="cov-block">
+        <h3>Bergen County</h3>
+        <p>
+          <span data-lang-content="en">Premium suburbs and luxury enclaves &mdash; from family townhomes to estates with skyline views.</span>
+          <span data-lang-content="es">Suburbios premium y enclaves de lujo &mdash; desde townhomes familiares hasta residencias con vistas a Manhattan.</span>
+          <span data-lang-content="kr">프리미엄 교외 + 럭셔리 단지 &mdash; 패밀리 타운홈부터 맨해튼 스카이라인 뷰 저택까지.</span>
+        </p>
+        <ul class="cov-list">
+          <li>Edgewater &middot; Cliffside Park &middot; Fort Lee</li>
+          <li>Tenafly &middot; Closter &middot; Englewood</li>
+          <li>Glen Rock &middot; Tappan &middot; Palisades Park</li>
+        </ul>
+      </div>
+      <div class="cov-block">
+        <h3>
+          <span data-lang-content="en">Hudson County &amp; NYC Adjacent</span>
+          <span data-lang-content="es">Condado de Hudson y &aacute;reas de NYC</span>
+          <span data-lang-content="kr">허드슨 카운티 &amp; NYC 인접</span>
+        </h3>
+        <p>
+          <span data-lang-content="en">High-rise luxury and commuter-prime corridors with direct access to Manhattan.</span>
+          <span data-lang-content="es">Lujo en altura y corredores prime para commuters con acceso directo a Manhattan.</span>
+          <span data-lang-content="kr">하이라이즈 럭셔리 + 맨해튼 통근 프라임 코리도.</span>
+        </p>
+        <ul class="cov-list">
+          <li>Hoboken &middot; Jersey City &middot; Weehawken</li>
+          <li>West New York &middot; Union City</li>
+          <li>
+            <span data-lang-content="en">NYC dual-representation specialists</span>
+            <span data-lang-content="es">Especialistas en doble representaci&oacute;n NYC</span>
+            <span data-lang-content="kr">NYC 듀얼 리프리젠테이션 전문</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAMS -->
+  <section>
+    <div class="section-title">
+      <span data-lang-content="en">Specialty Teams</span>
+      <span data-lang-content="es">Equipos Especializados</span>
+      <span data-lang-content="kr">전문 팀</span>
+    </div>
+    <h2 class="section-h">
+      <span data-lang-content="en">Two collectives within the office</span>
+      <span data-lang-content="es">Dos colectivos dentro de la oficina</span>
+      <span data-lang-content="kr">오피스 안의 두 컬렉티브</span>
+    </h2>
+    <div class="coverage">
+      <div class="cov-block" style="text-align:center;">
+        <h3>The Morales Group</h3>
+        <p>
+          <span data-lang-content="en">Bergen luxury &amp; bilingual client specialists.</span>
+          <span data-lang-content="es">Especialistas en lujo en Bergen y clientes biling&uuml;es.</span>
+          <span data-lang-content="kr">버겐 럭셔리 + 이중언어 클라이언트 전문.</span>
+        </p>
+      </div>
+      <div class="cov-block" style="text-align:center;">
+        <h3>MP Home Collection</h3>
+        <p>
+          <span data-lang-content="en">Curated listings across the Hudson corridor.</span>
+          <span data-lang-content="es">Propiedades curadas a lo largo del corredor Hudson.</span>
+          <span data-lang-content="kr">허드슨 코리도 큐레이티드 리스팅.</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HERITAGE -->
+  <div class="heritage">
+    <div class="yr">1766</div>
+    <p>
+      <span data-lang-content="en">Christie's heritage &mdash; over <em>250 years</em> of defining the world's most distinguished luxury market.</span>
+      <span data-lang-content="es">El legado de Christie's &mdash; m&aacute;s de <em>250 a&ntilde;os</em> definiendo el mercado de lujo m&aacute;s distinguido del mundo.</span>
+      <span data-lang-content="kr">크리스티의 유산 &mdash; <em>250년 이상</em>, 세계 최고급 시장의 기준을 정의해 왔습니다.</span>
+    </p>
+    <p style="font-size:13px; color:var(--ink-soft); margin-top:10px; font-style:italic;">
+      <span data-lang-content="en">25+ tri-state offices &middot; 1,000+ associates across NJ, NY &amp; CT</span>
+      <span data-lang-content="es">25+ oficinas tri-estatales &middot; 1,000+ asociados en NJ, NY y CT</span>
+      <span data-lang-content="kr">3주 25+ 오피스 &middot; 1,000+ 어소시에이트 (NJ &middot; NY &middot; CT)</span>
+    </p>
+  </div>
+
+  <footer>
+    Christie's International Real Estate Group &middot; NNJ
+    <div class="kenny">
+      <span data-lang-content="en">Kenny Baek &middot; Joining the Edgewater team &middot; Spring 2026</span>
+      <span data-lang-content="es">Kenny Baek &middot; Incorpor&aacute;ndose al equipo de Edgewater &middot; Primavera 2026</span>
+      <span data-lang-content="kr">Kenny Baek &middot; 엣지워터 팀 합류 &middot; 2026년 봄</span>
+    </div>
+  </footer>
+
+</div>
+
+<script>
+  const langButtons = document.querySelectorAll('[data-lang-btn]');
+  const body = document.body;
+  const narration = document.getElementById('narrationAudio');
+  const bgm = document.getElementById('bgmAudio');
+  const playBtn = document.getElementById('playBtn');
+  const bgmToggle = document.getElementById('bgmToggle');
+
+  // Language → audio file mapping (filled in once ElevenLabs renders)
+  const audioMap = {
+    en: 'audio/narration_en.mp3',
+    es: 'audio/narration_es.mp3',
+    kr: 'audio/narration_kr.mp3'
+  };
+  const bgmFile = 'audio/bgm_luxury.mp3';
+  bgm.src = bgmFile;
+  bgm.volume = 0.18;
+
+  function setLang(lang) {
+    body.dataset.lang = lang;
+    document.documentElement.lang = lang === 'kr' ? 'ko' : lang;
+    langButtons.forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.langBtn === lang);
+    });
+    const wasPlaying = !narration.paused;
+    narration.src = audioMap[lang];
+    if (wasPlaying) {
+      narration.play().catch(() => {});
+    }
+  }
+
+  langButtons.forEach(btn => {
+    btn.addEventListener('click', () => setLang(btn.dataset.langBtn));
+  });
+
+  playBtn.addEventListener('click', () => {
+    if (!narration.src) narration.src = audioMap[body.dataset.lang];
+    if (narration.paused) {
+      narration.play().then(() => {
+        playBtn.innerHTML = '&#10074;&#10074;';
+      }).catch(err => console.warn('narration not yet available', err));
+    } else {
+      narration.pause();
+      playBtn.innerHTML = '&#9654;';
+    }
+  });
+
+  narration.addEventListener('ended', () => {
+    playBtn.innerHTML = '&#9654;';
+  });
+
+  bgmToggle.addEventListener('click', () => {
+    if (bgm.paused) {
+      bgm.play().then(() => bgmToggle.classList.add('on')).catch(() => {});
+    } else {
+      bgm.pause();
+      bgmToggle.classList.remove('on');
+    }
+  });
+
+  // Initial
+  setLang('en');
+</script>
+
+</body>
+</html>
